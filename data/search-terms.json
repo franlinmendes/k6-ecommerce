@@ -1,0 +1,62 @@
+[
+  {
+    "q": "Notebook",
+    "category": "Electronics",
+    "minPrice": 50,
+    "maxPrice": 3000
+  },
+  {
+    "q": "Smartphone",
+    "category": "Computers",
+    "minPrice": 50,
+    "maxPrice": 3300
+  },
+  {
+    "q": "Headphone",
+    "category": "Smartphones",
+    "minPrice": 50,
+    "maxPrice": 3600
+  },
+  {
+    "q": "Gaming Keyboard",
+    "category": "Gaming",
+    "minPrice": 50,
+    "maxPrice": 3900
+  },
+  {
+    "q": "Monitor",
+    "category": "Books",
+    "minPrice": 50,
+    "maxPrice": 4200
+  },
+  {
+    "q": "Livro",
+    "category": "Home",
+    "minPrice": 50,
+    "maxPrice": 4500
+  },
+  {
+    "q": "Cadeira",
+    "category": "Sports",
+    "minPrice": 50,
+    "maxPrice": 4800
+  },
+  {
+    "q": "Camera",
+    "category": "Audio",
+    "minPrice": 50,
+    "maxPrice": 5100
+  },
+  {
+    "q": "Smart TV",
+    "category": "Kitchen",
+    "minPrice": 50,
+    "maxPrice": 5400
+  },
+  {
+    "q": "Running Shoes",
+    "category": "Fashion",
+    "minPrice": 50,
+    "maxPrice": 5700
+  }
+]

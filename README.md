@@ -13,7 +13,7 @@ Em outro terminal, na raiz do projeto:
 ```
 k6 run tests/closed-model.js              # modelo fechado: compra
 k6 run tests/open-model.js                # modelo aberto: navegação
-k6 run -e VUS=8 -e THINK_MAX=2 tests/closed-model.js
+k6 run -e VUS=5 tests/closed-model.js
 ```
 
 A API degrada conforme o req/s (acima de 10 rps). Por isso o padrão do modelo fechado é 5 VUs: com 10 VUs.

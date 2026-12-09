@@ -10,15 +10,15 @@ npm start
 O localhost vai ser iniciado.
 
 Em outro terminal, na raiz do projeto:
-
-k6 run tests/closed-model.js              # modelo fechado: jornada de compra
+```
+k6 run tests/closed-model.js              # modelo fechado: compra
 k6 run tests/open-model.js                # modelo aberto: navegação
 k6 run -e VUS=8 -e THINK_MAX=2 tests/closed-model.js
+```
 
+A API degrada conforme o req/s (acima de 10 rps). Por isso o padrão do modelo fechado é 5 VUs: com 10 VUs.
 
-A API degrada conforme o req/s (latência em `GET /products`, 503 em `POST /orders` acima de 10 rps). Por isso o padrão do modelo fechado é 5 VUs: com 10 VUs, picos de requests alinhadas passam de 10 rps e `order_success_rate` falha. Os dados da API ficam em memória: reinicie-a para comparar execuções.
-
-## Onde cada conceito foi aplicado
+## Aplicacao dos conceitos
 
 | Conceito | Onde |
 |---|---|

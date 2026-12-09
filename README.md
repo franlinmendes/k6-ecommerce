@@ -2,10 +2,11 @@ Testes usando  k6 da [API de eCommerce](https://github.com/tiagotaq/ecommerce_pe
 
 ## Como executar
 
+```
 cd api 
 npm install 
 npm start
-
+```
 O localhost vai ser iniciado.
 
 Em outro terminal, na raiz do projeto:
